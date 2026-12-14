@@ -1,0 +1,20 @@
+alembic==1.17.2
+fastapi==0.123.10
+httpx==0.28.1
+joblib==1.5.3
+matplotlib==3.10.8
+nbclient==0.10.2
+nbformat==5.10.4
+numpy==2.2.6
+openpyxl==3.1.5
+pandas==2.3.3
+psycopg[binary]==3.3.2
+pyarrow==22.0.0
+pydantic==2.12.5
+python-multipart==0.0.20
+SQLAlchemy==2.0.45
+scikit-learn==1.8.0
+scipy==1.16.3
+uvicorn==0.38.0
+xgboost==3.1.2; sys_platform != "linux"
+xgboost-cpu==3.1.2; sys_platform == "linux"

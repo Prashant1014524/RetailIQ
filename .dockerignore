@@ -1,0 +1,12 @@
+.env
+.venv
+.git
+.pytest_cache
+.ruff_cache
+**/__pycache__
+artifacts
+data
+frontend/node_modules
+frontend/dist
+notebooks
+reports

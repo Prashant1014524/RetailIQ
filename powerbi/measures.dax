@@ -1,0 +1,56 @@
+Recorded Revenue USD =
+SUM ( shopping_fact[purchase_amount_usd] )
+
+Snapshot Customers =
+DISTINCTCOUNT ( shopping_fact[customer_id] )
+
+Average Purchase USD =
+AVERAGE ( shopping_fact[purchase_amount_usd] )
+
+Observed Average Rating =
+AVERAGE ( shopping_fact[review_rating] )
+
+Rated Records =
+COUNT ( shopping_fact[review_rating] )
+
+Subscription Share =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( shopping_fact ), shopping_fact[subscription_status] = TRUE () ),
+    COUNTROWS ( shopping_fact )
+)
+
+Discount Share =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( shopping_fact ), shopping_fact[discount_applied] = TRUE () ),
+    COUNTROWS ( shopping_fact )
+)
+
+Historical Purchase Value GBP =
+SUM ( retail_invoice_totals[sales_gbp] )
+
+Historical Repeat Buyer Share =
+VAR Buyers =
+    FILTER (
+        ADDCOLUMNS (
+            VALUES ( retail_invoice_totals[customer_id] ),
+            "Purchases", CALCULATE ( COUNTROWS ( retail_invoice_totals ) )
+        ),
+        NOT ISBLANK ( retail_invoice_totals[customer_id] )
+    )
+RETURN
+    DIVIDE ( COUNTROWS ( FILTER ( Buyers, [Purchases] >= 2 ) ), COUNTROWS ( Buyers ) )
+
+Segment Revenue USD =
+SUM ( segment_observations[purchase_amount_usd] )
+
+Segment Revenue Share =
+DIVIDE (
+    [Segment Revenue USD],
+    CALCULATE ( [Segment Revenue USD], REMOVEFILTERS ( segment_observations[segment_name] ) )
+)
+
+High Inactivity Risk Share =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( churn_scores ), churn_scores[risk] = "High" ),
+    COUNTROWS ( churn_scores )
+)

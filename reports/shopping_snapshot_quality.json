@@ -1,0 +1,318 @@
+{
+  "categorical_distributions": {
+    "Category": {
+      "Accessories": 1240,
+      "Clothing": 1737,
+      "Footwear": 599,
+      "Outerwear": 324
+    },
+    "Color": {
+      "Beige": 147,
+      "Black": 167,
+      "Blue": 152,
+      "Brown": 141,
+      "Charcoal": 153,
+      "Cyan": 166,
+      "Gold": 138,
+      "Gray": 159,
+      "Green": 169,
+      "Indigo": 147,
+      "Lavender": 147,
+      "Magenta": 152,
+      "Maroon": 158,
+      "Olive": 177,
+      "Orange": 154,
+      "Peach": 149,
+      "Pink": 153,
+      "Purple": 151,
+      "Red": 148,
+      "Silver": 173,
+      "Teal": 172,
+      "Turquoise": 145,
+      "Violet": 166,
+      "White": 142,
+      "Yellow": 174
+    },
+    "Discount Applied": {
+      "No": 2223,
+      "Yes": 1677
+    },
+    "Frequency of Purchases": {
+      "Annually": 572,
+      "Bi-Weekly": 547,
+      "Every 3 Months": 584,
+      "Fortnightly": 542,
+      "Monthly": 553,
+      "Quarterly": 563,
+      "Weekly": 539
+    },
+    "Gender": {
+      "Female": 1248,
+      "Male": 2652
+    },
+    "Item Purchased": {
+      "Backpack": 143,
+      "Belt": 161,
+      "Blouse": 171,
+      "Boots": 144,
+      "Coat": 161,
+      "Dress": 166,
+      "Gloves": 140,
+      "Handbag": 153,
+      "Hat": 154,
+      "Hoodie": 151,
+      "Jacket": 163,
+      "Jeans": 124,
+      "Jewelry": 171,
+      "Pants": 171,
+      "Sandals": 160,
+      "Scarf": 157,
+      "Shirt": 169,
+      "Shoes": 150,
+      "Shorts": 157,
+      "Skirt": 158,
+      "Sneakers": 145,
+      "Socks": 159,
+      "Sunglasses": 161,
+      "Sweater": 164,
+      "T-shirt": 147
+    },
+    "Location": {
+      "Alabama": 89,
+      "Alaska": 72,
+      "Arizona": 65,
+      "Arkansas": 79,
+      "California": 95,
+      "Colorado": 75,
+      "Connecticut": 78,
+      "Delaware": 86,
+      "Florida": 68,
+      "Georgia": 79,
+      "Hawaii": 65,
+      "Idaho": 93,
+      "Illinois": 92,
+      "Indiana": 79,
+      "Iowa": 69,
+      "Kansas": 63,
+      "Kentucky": 79,
+      "Louisiana": 84,
+      "Maine": 77,
+      "Maryland": 86,
+      "Massachusetts": 72,
+      "Michigan": 73,
+      "Minnesota": 88,
+      "Mississippi": 80,
+      "Missouri": 81,
+      "Montana": 96,
+      "Nebraska": 87,
+      "Nevada": 87,
+      "New Hampshire": 71,
+      "New Jersey": 67,
+      "New Mexico": 81,
+      "New York": 87,
+      "North Carolina": 78,
+      "North Dakota": 83,
+      "Ohio": 77,
+      "Oklahoma": 75,
+      "Oregon": 74,
+      "Pennsylvania": 74,
+      "Rhode Island": 63,
+      "South Carolina": 76,
+      "South Dakota": 70,
+      "Tennessee": 77,
+      "Texas": 77,
+      "Utah": 71,
+      "Vermont": 85,
+      "Virginia": 77,
+      "Washington": 73,
+      "West Virginia": 81,
+      "Wisconsin": 75,
+      "Wyoming": 71
+    },
+    "Payment Method": {
+      "Bank Transfer": 612,
+      "Cash": 670,
+      "Credit Card": 671,
+      "Debit Card": 636,
+      "PayPal": 677,
+      "Venmo": 634
+    },
+    "Promo Code Used": {
+      "No": 2223,
+      "Yes": 1677
+    },
+    "Season": {
+      "Fall": 975,
+      "Spring": 999,
+      "Summer": 955,
+      "Winter": 971
+    },
+    "Shipping Type": {
+      "2-Day Shipping": 627,
+      "Express": 646,
+      "Free Shipping": 675,
+      "Next Day Air": 648,
+      "Standard": 654,
+      "Store Pickup": 650
+    },
+    "Size": {
+      "L": 1053,
+      "M": 1755,
+      "S": 663,
+      "XL": 429
+    },
+    "Subscription Status": {
+      "No": 2847,
+      "Yes": 1053
+    }
+  },
+  "columns": 18,
+  "dataset_id": "shopping_snapshot",
+  "discount_promo_match": {
+    "compared_rows": 3900,
+    "matched_rows": 3900
+  },
+  "exact_duplicate_rows": 0,
+  "invalid_or_missing_required_by_column": {},
+  "invalid_rows": 0,
+  "limitations": [
+    "Source describes simulated shopping data.",
+    "One observed purchase per dataset-local customer ID in the pinned input.",
+    "No purchase timestamps, invoices, written review text or purchase channel.",
+    "Distributions cover well-formed rows. Numeric summaries omit missing and invalid values.",
+    "Categorical distributions retain observed labels, including any invalid flag values.",
+    "Invalid row counts cover width, required values, numeric checks and Yes/No flags.",
+    "Duplicate rows and repeated IDs are reported separately from invalid rows."
+  ],
+  "malformed_rows": 0,
+  "missing_by_column": {
+    "Age": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "Category": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "Color": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "Customer ID": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "Discount Applied": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "Frequency of Purchases": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "Gender": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "Item Purchased": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "Location": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "Payment Method": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "Previous Purchases": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "Promo Code Used": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "Purchase Amount (USD)": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "Review Rating": {
+      "count": 37,
+      "percentage": 0.9487
+    },
+    "Season": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "Shipping Type": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "Size": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "Subscription Status": {
+      "count": 0,
+      "percentage": 0.0
+    }
+  },
+  "missing_cell_percentage": 0.0527,
+  "missing_cells": 37,
+  "missing_ratings_by_category": {
+    "Accessories": 11,
+    "Clothing": 19,
+    "Footwear": 5,
+    "Outerwear": 2
+  },
+  "numeric_statistics": {
+    "Age": {
+      "count": 3900,
+      "iqr_flags": 0,
+      "max": 70,
+      "mean": 44.0685,
+      "median": 44.0,
+      "min": 18,
+      "q1": 31.0,
+      "q3": 57.0
+    },
+    "Previous Purchases": {
+      "count": 3900,
+      "iqr_flags": 0,
+      "max": 50,
+      "mean": 25.3515,
+      "median": 25.0,
+      "min": 1,
+      "q1": 13.0,
+      "q3": 38.0
+    },
+    "Purchase Amount (USD)": {
+      "count": 3900,
+      "iqr_flags": 0,
+      "max": 100.0,
+      "mean": 59.7644,
+      "median": 60.0,
+      "min": 20.0,
+      "q1": 39.0,
+      "q3": 81.0
+    },
+    "Review Rating": {
+      "count": 3863,
+      "iqr_flags": 0,
+      "max": 5.0,
+      "mean": 3.7501,
+      "median": 3.8,
+      "min": 2.5,
+      "q1": 3.1,
+      "q3": 4.4
+    }
+  },
+  "raw_sha256": "d1f0b8e906cde9d909361ea28f08b0f33e74659ed4a42cd1d747fd9db2ffa701",
+  "repeated_customer_id_rows": 0,
+  "rows": 3900,
+  "total_valid_purchase_amount_usd": 233081.0,
+  "unique_valid_customer_ids": 3900,
+  "well_formed_rows": 3900
+}
